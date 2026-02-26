@@ -1,3 +1,4 @@
-p {
-  font-size: 150px;
+:root {
+  /* add global styling variables here; build your own tailwind */
+  margin: 0;
 }
